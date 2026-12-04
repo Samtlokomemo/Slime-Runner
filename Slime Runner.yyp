@@ -1,0 +1,48 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Slime Runner",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[
+    {"$GMFolder":"","%Name":"Enemies","folderPath":"folders/Enemies.yy","name":"Enemies","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Tiles","folderPath":"folders/Tiles.yy","name":"Tiles","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Slime","folderPath":"folders/Slime.yy","name":"Slime","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2026.1.1.34",
+  },
+  "name":"Slime Runner",
+  "resources":[
+    {"id":{"name":"o3D","path":"objects/o3D/o3D.yy",},},
+    {"id":{"name":"oCam","path":"objects/oCam/oCam.yy",},},
+    {"id":{"name":"oEnemyFather","path":"objects/oEnemyFather/oEnemyFather.yy",},},
+    {"id":{"name":"oGameControl","path":"objects/oGameControl/oGameControl.yy",},},
+    {"id":{"name":"oSlime","path":"objects/oSlime/oSlime.yy",},},
+    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"scrRes","path":"scripts/scrRes/scrRes.yy",},},
+    {"id":{"name":"sEnemy","path":"sprites/sEnemy/sEnemy.yy",},},
+    {"id":{"name":"sRoad","path":"sprites/sRoad/sRoad.yy",},},
+    {"id":{"name":"sSlime","path":"sprites/sSlime/sSlime.yy",},},
+    {"id":{"name":"sTileset","path":"sprites/sTileset/sTileset.yy",},},
+    {"id":{"name":"Tileset","path":"tilesets/Tileset/Tileset.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
