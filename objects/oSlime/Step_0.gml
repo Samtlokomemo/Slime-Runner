@@ -1,3 +1,9 @@
-hspd = lerp(hspd, device_mouse_x_to_gui(0), .03);
+// Teclas
+var _hor = real(keyboard_check(ord("D"))) - real(keyboard_check(ord("A")));
 
-x = clamp(hspd, 0 + halfSprite, room_width - halfSprite);
+var _moveX = lengthdir_x(_hor * spd, image_angle);
+
+if(abs(_moveX) < abs(hspd)) hspd *= .99;
+    else hspd = _moveX;
+
+move_and_collide(hspd, 0, [oColisor]);

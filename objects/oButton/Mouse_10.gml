@@ -1,0 +1,1 @@
+animProgress = 0;
