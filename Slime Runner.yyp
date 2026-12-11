@@ -86,7 +86,6 @@
   },
   "name":"Slime Runner",
   "resources":[
-    {"id":{"name":"acModalBounce","path":"animcurves/acModalBounce/acModalBounce.yy",},},
     {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
     {"id":{"name":"o3D","path":"objects/o3D/o3D.yy",},},
     {"id":{"name":"oButton","path":"objects/oButton/oButton.yy",},},
